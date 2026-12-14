@@ -11,7 +11,7 @@
     "typecheck": "tsc"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.10",
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "26.6.11",
     "@yarnpkg/core": "4.9.3",
